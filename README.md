@@ -51,7 +51,7 @@ Uma simulação 2D de gravidade N-corpos inspirada na mitologia nórdica, implem
 ## Estrutura do Código
 
 - `Aesir`: Struct para corpos (posição, velocidade, aceleração, massa, raio, cor).
-- Funções nomeadas em mitologia nórdica (pt-br).
+- Funções nomeadas em mitologia nórdica.
 - Loop principal: Atualização física, renderização, controles.
 
 ## Testando Teorias
